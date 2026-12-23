@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = 'My resolution was no phone in bed, and by 12:04 a.m. I was in bed watching a video about quitting my phone.'
+LINE = 'My resolution was 'no phone in bed,' and by 12:04 a.m. I was in bed watching 'how to quit your phone' in 4K, with snacks.'
 LIMIT = 160
 
 
